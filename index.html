@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Natural | Medicina Natural Premium</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/img/logo.png">
+</head>
+<body>
+
+<div class="topbar">
+  <span>🌿 Tu salud, lo más natural</span>
+  <span>🚚 Envíos a todo Honduras</span>
+  <span>📞 Atención: +504 9456-7890</span>
+</div>
+
+<header class="header">
+  <div class="brand">
+    <img src="assets/img/logo.png" alt="Todo Natural">
+    <div>
+      <h1>Todo Natural</h1>
+      <p>Medicina Natural</p>
+    </div>
+  </div>
+
+  <div class="search">
+    <input id="searchInput" type="text" placeholder="Buscar producto natural..." onkeyup="filterProducts()">
+    <button>🔍</button>
+  </div>
+
+  <button class="cart-btn" onclick="openCart()">🛒 Carrito <span id="cartCount">0</span></button>
+</header>
+
+<nav class="nav">
+  <a href="#inicio">Inicio</a>
+  <a href="#empresa">Nosotros</a>
+  <a href="#productos">Productos</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#qr">QR</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <span>Productos naturales premium</span>
+    <h2>Tu salud,<br><b>lo más natural</b></h2>
+    <p>Vitaminas, suplementos y productos naturales para una vida más saludable.</p>
+    <a href="#productos">Ver productos</a>
+  </div>
+  <div class="hero-products">
+    <img src="assets/img/ajo-king.jpg" alt="Ajo King Double Acción"><img src="assets/img/calcio-d3.jpg" alt="Calcio + D3"><img src="assets/img/ashwagandha.jpg" alt="Ashwagandha + Magnesio"><img src="assets/img/magnesium-herbalmax.jpg" alt="Magnesium Citrate Herbalmax"><img src="assets/img/magnesium-now.jpg" alt="Magnesium Citrate NOW">
+  </div>
+</section>
+
+<section class="benefits">
+  <div>🌿 <b>100% Natural</b><p>Productos de calidad.</p></div>
+  <div>🛡️ <b>Calidad garantizada</b><p>Confianza y bienestar.</p></div>
+  <div>🚚 <b>Envíos rápidos</b><p>A todo Honduras.</p></div>
+  <div>🎧 <b>Atención personalizada</b><p>Soporte especializado.</p></div>
+</section>
+
+<section class="section" id="empresa">
+  <div class="title">
+    <span>Empresa</span>
+    <h2>Sobre Todo Natural</h2>
+    <p>Somos una empresa dedicada a productos naturales, suplementos y bienestar, con una imagen moderna y profesional.</p>
+  </div>
+
+  <div class="features">
+    <div><h3>Misión</h3><p>Ofrecer productos naturales de calidad para apoyar el bienestar de nuestros clientes.</p></div>
+    <div><h3>Visión</h3><p>Ser una marca reconocida en medicina natural por confianza y buen servicio.</p></div>
+    <div><h3>Valores</h3><p>Calidad, honestidad, responsabilidad, atención y compromiso.</p></div>
+  </div>
+</section>
+
+<section class="section products" id="productos">
+  <div class="title">
+    <span>Catálogo premium</span>
+    <h2>Productos destacados</h2>
+    <p>Catálogo con las imágenes que enviaste, carrito funcional y factura visual.</p>
+  </div>
+
+  <div class="product-grid">
+    
+      <article class="product-card" data-name="ajo king double acción">
+        <div class="product-img">
+          <img src="assets/img/ajo-king.jpg" alt="Ajo King Double Acción">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Ajo King Double Acción</h3>
+          <p>Apoya la flexibilidad y bienestar articular.</p>
+          <strong>L 450</strong>
+          <button onclick="addToCart('Ajo King Double Acción', 450)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="calcio + d3">
+        <div class="product-img">
+          <img src="assets/img/calcio-d3.jpg" alt="Calcio + D3">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Calcio + D3</h3>
+          <p>Apoyo para huesos, dientes y bienestar general.</p>
+          <strong>L 380</strong>
+          <button onclick="addToCart('Calcio + D3', 380)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="ashwagandha + magnesio">
+        <div class="product-img">
+          <img src="assets/img/ashwagandha.jpg" alt="Ashwagandha + Magnesio">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Ashwagandha + Magnesio</h3>
+          <p>Apoya energía, vitalidad, memoria y concentración.</p>
+          <strong>L 550</strong>
+          <button onclick="addToCart('Ashwagandha + Magnesio', 550)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="magnesium citrate herbalmax">
+        <div class="product-img">
+          <img src="assets/img/magnesium-herbalmax.jpg" alt="Magnesium Citrate Herbalmax">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Magnesium Citrate Herbalmax</h3>
+          <p>Apoyo para huesos, músculos y sistema nervioso.</p>
+          <strong>L 420</strong>
+          <button onclick="addToCart('Magnesium Citrate Herbalmax', 420)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="magnesium citrate now">
+        <div class="product-img">
+          <img src="assets/img/magnesium-now.jpg" alt="Magnesium Citrate NOW">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Magnesium Citrate NOW</h3>
+          <p>Apoyo para energía y función nerviosa.</p>
+          <strong>L 480</strong>
+          <button onclick="addToCart('Magnesium Citrate NOW', 480)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="ginkgo biloba con ginseng">
+        <div class="product-img">
+          <img src="assets/img/ginseng.jpg" alt="Ginkgo Biloba con Ginseng">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Ginkgo Biloba con Ginseng</h3>
+          <p>Tónico natural para concentración y vitalidad.</p>
+          <strong>L 350</strong>
+          <button onclick="addToCart('Ginkgo Biloba con Ginseng', 350)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="probiomax">
+        <div class="product-img">
+          <img src="assets/img/probiomax.jpg" alt="Probiomax">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Probiomax</h3>
+          <p>Suplemento alimenticio con probióticos.</p>
+          <strong>L 400</strong>
+          <button onclick="addToCart('Probiomax', 400)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="triple omega 3-6-9">
+        <div class="product-img">
+          <img src="assets/img/omega.jpg" alt="Triple Omega 3-6-9">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Triple Omega 3-6-9</h3>
+          <p>Apoyo para corazón, cerebro y colesterol saludable.</p>
+          <strong>L 520</strong>
+          <button onclick="addToCart('Triple Omega 3-6-9', 520)">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="clorofila natural health">
+        <div class="product-img">
+          <img src="assets/img/clorofila.jpg" alt="Clorofila Natural Health">
+          <span>Natural</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">★★★★★</div>
+          <h3>Clorofila Natural Health</h3>
+          <p>Producto natural para bienestar y desintoxicación.</p>
+          <strong>L 320</strong>
+          <button onclick="addToCart('Clorofila Natural Health', 320)">Agregar al carrito</button>
+        </div>
+      </article>
+
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="title white">
+    <span>Servicios</span>
+    <h2>Compra fácil y segura</h2>
+    <p>Todo Natural ofrece atención rápida, productos confiables y diseño premium.</p>
+  </div>
+  <div class="service-grid">
+    <div>💚 Mejora tu salud</div>
+    <div>⚡ Energía natural</div>
+    <div>🧘 Bienestar total</div>
+    <div>🛡️ Calidad garantizada</div>
+  </div>
+</section>
+
+<section class="section qr-section" id="qr">
+  <div class="qr-box">
+    <div>
+      <span>Código QR</span>
+      <h2>Escanea nuestra tienda</h2>
+      <p>Este QR puede usarse en afiches, exposiciones, tarjetas o publicidad.</p>
+    </div>
+    <div class="qr-card">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=https://todo-natural-premium.com" alt="QR">
+      <strong>todo-natural-premium.com</strong>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contacto">
+  <div class="contact-card">
+    <div>
+      <span>Contacto</span>
+      <h2>Haz tu pedido</h2>
+      <p><b>Teléfono:</b> +504 9456-7890</p>
+      <p><b>Correo:</b> todonatural@gmail.com</p>
+      <p><b>Ubicación:</b> Honduras</p>
+      <p><b>Horario:</b> Lunes a sábado, 8:00 AM - 6:00 PM</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Nombre completo">
+      <input type="text" placeholder="Teléfono">
+      <input type="text" placeholder="Dirección">
+      <textarea placeholder="Mensaje"></textarea>
+      <button type="button" onclick="sendMessage()">Enviar mensaje</button>
+    </form>
+  </div>
+</section>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<aside class="cart" id="cart">
+  <div class="cart-header">
+    <div class="cart-title">
+      <img src="assets/img/logo.png" alt="Logo">
+      <h2>Carrito</h2>
+    </div>
+    <button onclick="closeCart()">✕</button>
+  </div>
+
+  <div id="cartItems" class="cart-items"></div>
+
+  <div class="cart-summary">
+    <p><span>Subtotal</span><b id="subtotal">L 0</b></p>
+    <p><span>Envío</span><b>L 60</b></p>
+    <h3><span>Total</span><b id="total">L 0</b></h3>
+    <button onclick="finishOrder()">Generar factura</button>
+    <button class="clear" onclick="clearCart()">Vaciar carrito</button>
+  </div>
+</aside>
+
+<div class="invoice" id="invoice">
+  <div class="invoice-box">
+    <button class="close-invoice" onclick="closeInvoice()">✕</button>
+    <img src="assets/img/logo.png" alt="Logo">
+    <h2>Factura Todo Natural</h2>
+    <div id="invoiceDetails"></div>
+  </div>
+</div>
+
+<footer>
+  <img src="assets/img/logo.png" alt="Todo Natural">
+  <p>© 2026 Todo Natural | Medicina Natural | Tu salud, lo más natural</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
